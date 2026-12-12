@@ -1,16 +1,68 @@
-## Hi there 👋
+# 👋 Hi, I'm Monish R
 
-<!--
-**MonishDoss/MonishDoss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Software Engineer | 💡 Tech Enthusiast | 🎯 Lifelong Learner
 
-Here are some ideas to get you started:
+I'm a passionate developer focused on building impactful software using modern technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 💡 Areas of Expertise
+
+- 🌐 **Full-Stack Development**  
+  Building end-to-end web applications using **React.js**, **Next.js**, **Node.js**, **Spring Boot**, **Prisma**, and **Tailwind CSS**.
+
+- 🎨 **Frontend Development**  
+  Creating responsive and intuitive UIs with **React.js**, **Next.js**, **Tailwind CSS**, and **Framer Motion**.
+
+- 🛠️ **Backend Development**  
+  Designing scalable and secure APIs using **Spring Boot** (Java) and **Node.js**, supporting RESTful services and real-time processing.
+
+- 🗃️ **Database Management**  
+  Handling data efficiently with **PostgreSQL**, **MySQL**, **MongoDB**, and **Firebase**, using modern ORMs like **Prisma** and **Drizzle**.
+
+- 🧠 **Artificial Intelligence & Machine Learning**  
+  Creating intelligent systems using **Python**, **OpenCV**, and ML libraries — integrated into real-time, high-impact applications.
+
+- 📡 **IoT & Embedded Systems**  
+  Developing hardware-powered automation projects with **Raspberry Pi**, **STM32**, **ESP**, and **Arduino**.
+
+---
+
+### 🚀 Projects & Highlights
+
+- 🥇 **Hackathon Winner** – *Real-time Video Conferencing App*  
+  Built using **Spring Boot**, **React.js**, and **Python (OpenCV)**, with eye-tracking and facial motion detection.
+
+- 🤖 **Smart Traffic Automation**  
+  Designed an AI-based system using **Raspberry Pi** to detect emergency vehicles and dynamically adjust traffic signals.
+
+- 🏥 **Hospital Automation System**  
+  Developed a real-time vital monitoring and alerting system using **Raspberry Pi**, sensors like **MAX30102** and **DHT22**, and Python.
+
+- 🔐 **Blockchain-Based Secure Chat App**  
+  Created a decentralized, secure messaging app from scratch with **Java** and **Spring Boot**, utilizing blockchain for message encryption.
+
+---
+
+### 🧰 Tech Stack
+
+#### **Languages**  
+- `Java`, `Python`, `C`, `C++`, `JavaScript`, `TypeScript`, `SQL`, `HTML`, `CSS`
+
+#### **Frameworks & Libraries**  
+- `Spring Boot`, `React.js`, `Next.js`, `Tailwind CSS`, `Express.js`, `Framer Motion`, `OpenCV`
+
+#### **Databases & Tools**  
+- `PostgreSQL`, `MySQL`, `MongoDB`, `Firebase`, `Prisma`, `Drizzle ORM`, `Docker`, `Git`, `Linux`
+
+#### **Other Tools & Technologies**  
+- `Clerk Auth`, `REST APIs`, `WebRTC`, `Figma`, `Microservices`, `Sensor Integration`
+
+---
+
+## 📫 Let's Connect!
+
+- 📧 Email: [monishdoss2005@gmail.com](mailto:monishdoss2005@gmail.com)  
+- 💻 [GitHub](https://github.com/MonishDoss)  
+- 🔗 [LinkedIn](https://linkedin.com/in/monishdoss)  
+- 🌐[Portfolio](https://portfolio.monishdoss.tech/)
